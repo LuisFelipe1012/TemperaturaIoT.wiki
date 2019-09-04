@@ -26,6 +26,8 @@ Diagrama de bloques
 
 Procedimiento
 
+![](https://github.com/LuisFelipe1012/TemperaturaIoT/blob/master/flujo.jpeg)
+
 Para cumplir con lo propuesto en el laboratorio, se siguieron los siguientes pasos:
 
 instalación de la librería para el sensor de temperatura
