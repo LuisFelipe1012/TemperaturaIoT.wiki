@@ -17,10 +17,6 @@ El estudiante debe realizar los componentes de software y hardware del controlad
 
 
 
-Imágen 1. sensor con empaquetado sumergible
-
-
-Imágen 2. sensor con empaquetado de transistor
 
 
 Diagrama de bloques
