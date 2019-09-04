@@ -12,15 +12,7 @@ Introducción
 
 El estudiante debe realizar los componentes de software y hardware del controlador de temperatura, con el fin de cumplir con los requerimientos del sistema, el montaje debe contar con un led que informe de las variaciones a determinada temperatura, el sensor ds18b20 y un pulsador que pueda desactivar la alarma; debe realizar un despliegue web por medio del Node Red para la monitorización y control del sistema.
 
-Materiales utilizados
 
-Computador
-Raspberry pi 3
-Sensor ds18b20
-Protoboard
-resistencias de 330 ohms
-Led
-Cables de conexión (de los componentes y nos necesarios para la raspberry)
 
 DS18B20
 
