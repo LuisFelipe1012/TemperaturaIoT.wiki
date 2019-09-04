@@ -20,6 +20,7 @@ El estudiante debe realizar los componentes de software y hardware del controlad
 
 
 Diagrama de bloques
+![](https://drive.google.com/drive/u/1/my-drive)
 
 
 Procedimiento
