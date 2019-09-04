@@ -15,11 +15,11 @@ Imágen 2. Sensor con empaquetado de transistor
 Características:
 
 
-Rango de temperatura: -55 a 125°C
-Resolución: de 9 a 12 bits (configurable)
-Interfaz 1-Wire (Puede funcionar con un solo pin)
-Identificador interno único de 64 bits
-Múltiples sensores puede compartir el mismo pin
-Precisión: ±0.5°C (de -10°C a +85°C)
-Tiempo de captura inferior a 750ms
-Alimentación: 3.0V a 5.5V
+* Rango de temperatura: -55 a 125°C\n
+* Resolución: de 9 a 12 bits (configurable)
+* Interfaz 1-Wire (Puede funcionar con un solo pin)
+* Identificador interno único de 64 bits
+* Múltiples sensores puede compartir el mismo pin
+* Precisión: ±0.5°C (de -10°C a +85°C)
+* Tiempo de captura inferior a 750ms
+* Alimentación: 3.0V a 5.5V
