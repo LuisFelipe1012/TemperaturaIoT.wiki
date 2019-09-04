@@ -46,7 +46,7 @@ npm install node-red.contrib-ds18b20-sensor
 montaje del sensor para su prueba con la librería
 En este punto se realizó el montaje del sensor en la protoboard, además se realizó una red con dos nodos para verificar su correcto funcionamiento con la medición de la temperatura
 
-
+![](http://www.circuitbasics.com/wp-content/uploads/2016/03/Raspberry-Pi-DS18B20.png)
 Imágen 3. conexión del sensor ds18b20 a la Raspberry pi
 
 Unión con el led y el pulsador para el controlador físico
