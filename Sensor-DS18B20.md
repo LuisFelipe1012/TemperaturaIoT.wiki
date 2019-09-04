@@ -7,7 +7,11 @@ Es un sensor de temperatura que permite mediciones entre -55 y 125 °C, se encue
 Imágen 1. sensor con empaquetado sumergible
 
 ![](http://www.geekbotelectronics.com/wp-content/uploads/2015/11/DS18B20.jpg)
+
 Imágen 2. Sensor con empaquetado de transistor
+
+
+
 Características:
 
 
