@@ -28,3 +28,6 @@ Hasta ese momento no se había añadido bien la parte del pulsador, esta se apli
                `msg.payload='0';`
    `}`
 `return msg;`
+
+* Después de esto, se procedió a hacer la página web para la visualización de los datos, para ello se agregó el siguiente flow:
+
