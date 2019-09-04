@@ -15,9 +15,9 @@ Hasta ese momento no se había añadido bien la parte del pulsador, esta se apli
 `var temp = global.get("temp");
 `var Pul = global.get("pulsador");`
 `if(temp>26){`
-`    var banderita;`
-`    banderita = '1';`
- `   msg.payload='1';`
+    `var banderita;`
+    `banderita = '1';`
+    `msg.payload='1';`
 `}else{`
     `msg.payload='0';`
 `}`
