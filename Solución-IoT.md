@@ -19,12 +19,12 @@ Hasta ese momento no se había añadido bien la parte del pulsador, esta se apli
 `    banderita = '1';`
  `   msg.payload='1';`
 `}else{`
-    msg.payload='0';
-}
-if(banderita=='1'){
-        msg.payload='1';
-    }
-    if(Pul==1){
-                msg.payload='0';
-    }
-return msg;`
+    `msg.payload='0';`
+`}`
+`if(banderita=='1'){`
+        `msg.payload='1';`
+    `}`
+    `if(Pul==1){`
+               `msg.payload='0';`
+   `}`
+`return msg;`
