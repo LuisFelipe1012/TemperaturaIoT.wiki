@@ -15,7 +15,7 @@ Imágen 2. Sensor con empaquetado de transistor
 Características:
 
 
-* Rango de temperatura: -55 a 125°C\n
+* Rango de temperatura: -55 a 125°C
 * Resolución: de 9 a 12 bits (configurable)
 * Interfaz 1-Wire (Puede funcionar con un solo pin)
 * Identificador interno único de 64 bits
