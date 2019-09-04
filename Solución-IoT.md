@@ -32,8 +32,8 @@ Hasta ese momento no se había añadido bien la parte del pulsador, esta se apli
 * Después de esto, se procedió a hacer la página web para la visualización de los datos, para ello se agregó el siguiente flow:
 ![](https://github.com/LuisFelipe1012/TemperaturaIoT/blob/master/flowred.PNG)
 
-Para la elaboración de la página se implementó el siguiente cósigo, sin embargo, no se logró obtener el resultado esperado, obteniendo al final solo algo de interfaz:
-<!DOCTYPE HTML>
+Para la elaboración de la página se implementó el siguiente código, sin embargo, no se logró obtener el resultado esperado, obteniendo al final solo algo de interfaz:
+`<!DOCTYPE HTML>
 <html>
 
 <head>
@@ -65,16 +65,22 @@ if(M.mensaje=='0'){
     return msg;  
 }   
 </script>
+
 <hr/><hr/>
 <button name="DETENER!!!!" type="button">
  <h1  align="center"> <svg aria-hidden="true" viewBox="0 0 10 10"><path d="m7.4 8.8-2.4-1.3-2.4 1.3.46-2.7-2-1.9 2.7-.39 1.2-2.5 1.2 2.5 2.7.39-1.9 1.9z"/></svg></h1>
   DETENER!!!
 </button>
+
 <div id=”part2″>0</div>
+
 <hr/>
+
 <hr/>
+
 <input type=”button” value=”Update” onClick=”sendMessage()” />
 </div>
 </div>
 </body>
-</html>
+
+</html>`
