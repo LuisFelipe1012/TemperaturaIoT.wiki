@@ -20,7 +20,7 @@ El estudiante debe realizar los componentes de software y hardware del controlad
 
 
 Diagrama de bloques
-![](https://drive.google.com/drive/u/1/my-drive)
+https://github.com/LuisFelipe1012/TemperaturaIoT/blob/master/bloques.PNG
 
 
 Procedimiento
